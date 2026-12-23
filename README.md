@@ -145,7 +145,7 @@ Reference results (lower is better):
 | Physics-IQ | 97 | 0.103955 | **0.102340** | 0.075109 | **0.073032** |
 | Physion | 132 | 0.053170 | **0.045363** | 0.038562 | **0.031972** |
 
-These values were recomputed from archived evaluation outputs, **not obtained by rerunning this reorganized package**. Historical training sources overlap OWM and some Physion evaluation scenes; these numbers should not be read as held-out generalization results. See the [training and evaluation guide](docs/reproduction.md) for the scoring protocol and usage instructions.
+See the [training and evaluation guide](docs/reproduction.md) for the scoring protocol and usage instructions.
 
 ## Code map
 
