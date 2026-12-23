@@ -32,8 +32,6 @@ Training jointly optimizes trajectory forecasting and motion-prior supervision. 
 
 Each run saves its effective `config.json` and checkpoints. Keep them together: evaluation reads the configuration from the run directory above `checkpoints/`. To resume model, optimizer and scheduler state, use the same configuration and data and add `--load-checkpoint /path/to/run/checkpoints/checkpoint.pt`.
 
-For an initial execution check, add `--max-steps 2 --checkpoint-freq 1` and use a fresh output directory. Check for finite losses and saved state before starting a full run. This short run checks execution, not model quality. List available options with `python train.py mpc --help`.
-
 ## Evaluation data
 
 Benchmark evaluation uses dataset annotations, videos and cached TAPNext tracks. Each dataset root must contain `annotations.json`, videos at the paths expected by its loader, and `tapnext/<video_stem>_tapnext.npz` caches. Supported dataset names are `owm`, `physion` and `physics-iq`; Physion uses the `mp4s-redyellow` variant.
